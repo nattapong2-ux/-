@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main() {
+    int num1, num2, max, result;
+    printf("Enter num1: ");
+    scanf("%d", &num1);
+    printf("Enter num2: ");
+    scanf("%d", &num2);
+    if (num1 > num2) {
+        max = num1;
+    } else {
+        max = num2;
+    }
+    if (num2 > num1) {
+        printf("True\n");
+        printf("Maximum is : %d\n", max);
+        result = num2 * 4;
+        printf("multiply x 4 = %d (num2*4)\n", result);
+    } else {
+        printf("False\n");
+        printf("Maximum is : %d\n", max);
+        result = num2 * 2;
+        printf("multiply x 2 = %d (num2*2)\n", result);
+    }
+}
